@@ -1,3 +1,3 @@
-# dummy student 10
+# Pemformat tanggal
 
-praktikum git
+Aplikasi CLI untuk latihan branch, pull request, dan code review IF13AT13.
